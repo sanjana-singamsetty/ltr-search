@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning to rank: BM25 vs LambdaRank</title>
+<style>
+body{margin:0;font:15px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:32px 20px 60px}h1{font-size:2.2rem;font-weight:700;letter-spacing:-.02em;margin:0 0 8px}
+.acc{color:#d7263d}select{font:inherit;padding:6px;border:1px solid #111;max-width:100%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+h2{font-size:1rem;text-transform:uppercase;letter-spacing:.08em;border-bottom:2px solid #111;padding-bottom:6px}
+ol{padding-left:22px;margin:0}li{padding:4px 0;border-bottom:1px solid #eee}.r2{border-left:4px solid #d7263d;padding-left:6px}.r1{border-left:4px solid #f4a3ad;padding-left:6px}
+.mv{font-size:12px;color:#d7263d;margin-left:6px}.n{font-size:1.6rem;font-weight:700}
+</style></head><body><main>
+<h1>BM25 vs <span class="acc">LambdaRank</span></h1>
+<p>NFCorpus, held-out test queries. Left: tuned BM25 order of the top 30 candidates. Right: the same 30 reranked by the LightGBM LambdaRank model running in your browser (ONNX). Red bar = highly relevant, pink = relevant (human labels).</p>
+<select id="q" aria-label="query"></select>
+<div class="grid"><div><h2>BM25 · NDCG@10 <span class="n" id="nb">–</span></h2><ol id="lb"></ol></div>
+<div><h2>LambdaRank · NDCG@10 <span class="n acc" id="nl">–</span></h2><ol id="ll"></ol></div></div>
+<p>Over all 323 test queries LambdaRank lifts NDCG@10 only modestly; see the <a class="acc" href="https://github.com/sanjana-singamsetty/ltr-search">report</a>. Here the full NDCG uses all of the query's relevant documents, even ones outside these 30.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+<script>
+(async()=>{const D=await (await fetch("data.json")).json(),sess=await ort.InferenceSession.create("lambdarank.onnx",{executionProviders:["wasm"]});
+const sel=document.getElementById("q");D.queries.forEach((q,i)=>sel.insertAdjacentHTML("beforeend",`<option value="${i}">${q.q}</option>`));
+const ndcg=(rels,ideal)=>{const d=rels.slice(0,10).reduce((s,g,i)=>s+(2**g-1)/Math.log2(i+2),0),z=ideal.reduce((s,g,i)=>s+(2**g-1)/Math.log2(i+2),0);return z?d/z:0;};
+const li=(d,extra="")=>`<li class="${d.r==2?"r2":d.r==1?"r1":""}">${d.t}${extra}</li>`;
+async function show(i){const Q=D.queries[i],k=D.features.length,X=new Float32Array(Q.docs.length*k);Q.docs.forEach((d,j)=>X.set(d.x,j*k));
+ const o=await sess.run({[sess.inputNames[0]]:new ort.Tensor("float32",X,[Q.docs.length,k])}),s=o[sess.outputNames[0]].data;
+ const order=Q.docs.map((_,j)=>j).sort((a,b)=>s[b]-s[a]);
+ document.getElementById("lb").innerHTML=Q.docs.slice(0,10).map(d=>li(d)).join("");
+ document.getElementById("ll").innerHTML=order.slice(0,10).map(j=>li(Q.docs[j],j===order.indexOf(j)?"":`<span class="mv">was #${j+1}</span>`)).join("");
+ document.getElementById("nb").textContent=ndcg(Q.docs.map(d=>d.r),Q.ideal).toFixed(3);
+ document.getElementById("nl").textContent=ndcg(order.map(j=>Q.docs[j].r),Q.ideal).toFixed(3);}
+sel.onchange=()=>show(+sel.value);show(0);})();
+</script></body></html>

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ltr-search"
+version = "0.1.0"
+description = "BM25 + LightGBM LambdaRank + MiniLM cross-encoder reranking on NFCorpus"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<2", "pandas>=2.2,<3", "scipy", "scikit-learn>=1.5,<1.6", "lightgbm==4.7.0", "matplotlib",
+                "onnx==1.17.0", "onnxruntime==1.20.1", "onnxmltools==1.13.0", "protobuf==5.29.3", "tokenizers==0.21.0"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+ltr = "ltr_search.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

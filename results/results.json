@@ -1,0 +1,826 @@
+{
+ "corpus": {
+  "docs": 3633,
+  "queries": {
+   "train": 2590,
+   "dev": 324,
+   "test": 323
+  }
+ },
+ "bm25": {
+  "default": {
+   "w_title": 1.0,
+   "w_body": 1.0,
+   "k1": 1.2,
+   "b": 0.75
+  },
+  "tuned": {
+   "w_title": 0.5,
+   "w_body": 1.0,
+   "k1": 0.9,
+   "b": 0.5
+  },
+  "grid_dev": [
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.3,
+    "dev_ndcg@10": 0.27867115330940373
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.5,
+    "dev_ndcg@10": 0.27808886534805194
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.75,
+    "dev_ndcg@10": 0.28006776591973587
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.9,
+    "dev_ndcg@10": 0.27940330447719264
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2796378600588828
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.5,
+    "dev_ndcg@10": 0.280029006336154
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2812742772210806
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2792907046960813
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2804472523813122
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2806617706925959
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2818540978370191
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2793112970477339
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2797609850310457
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.5,
+    "dev_ndcg@10": 0.28098182745163286
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.75,
+    "dev_ndcg@10": 0.28113666252408637
+   },
+   {
+    "w_title": 0.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.9,
+    "dev_ndcg@10": 0.28105124217751776
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2896902455026002
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.5,
+    "dev_ndcg@10": 0.29187591759062764
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2906111904191655
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.9,
+    "dev_ndcg@10": 0.29044323459876514
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2914602105990814
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2910633727662619
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2897244922595852
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.9,
+    "dev_ndcg@10": 0.28956297439532613
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.3,
+    "dev_ndcg@10": 0.29046236017281496
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.5,
+    "dev_ndcg@10": 0.29166338210971776
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.75,
+    "dev_ndcg@10": 0.29000241646239433
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.9,
+    "dev_ndcg@10": 0.28898424686114904
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.3,
+    "dev_ndcg@10": 0.28915893075999816
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.5,
+    "dev_ndcg@10": 0.29026962392740524
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.75,
+    "dev_ndcg@10": 0.28669999085628767
+   },
+   {
+    "w_title": 0.5,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.9,
+    "dev_ndcg@10": 0.28681691072823357
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.3,
+    "dev_ndcg@10": 0.28692164295577366
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2871000624348565
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.75,
+    "dev_ndcg@10": 0.28795567697518176
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2876176905044943
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2881485552469672
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.5,
+    "dev_ndcg@10": 0.28922026014515967
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.75,
+    "dev_ndcg@10": 0.28746546752889734
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.9,
+    "dev_ndcg@10": 0.28802285812827516
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.3,
+    "dev_ndcg@10": 0.28774927899402675
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2887703160613153
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2867329928514962
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2867674385664166
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.3,
+    "dev_ndcg@10": 0.28642904962388777
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.5,
+    "dev_ndcg@10": 0.28542497030413033
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2853023917491584
+   },
+   {
+    "w_title": 1.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.9,
+    "dev_ndcg@10": 0.284825222232875
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2797746147162076
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2787707068247207
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2773152686946662
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.9,
+    "dev_ndcg@10": 0.27542262526457084
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.3,
+    "dev_ndcg@10": 0.27856158872995845
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.5,
+    "dev_ndcg@10": 0.27700241329470515
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.75,
+    "dev_ndcg@10": 0.27441349226065304
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2741802141157212
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.3,
+    "dev_ndcg@10": 0.27771119106010383
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.5,
+    "dev_ndcg@10": 0.27545800482905797
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2744673828157453
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2738012043195148
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2774959777150139
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2737630901747426
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.75,
+    "dev_ndcg@10": 0.27359223734131494
+   },
+   {
+    "w_title": 2.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2726551773824004
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2703139282563792
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.5,
+    "dev_ndcg@10": 0.27216775860700465
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2702941478197337
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 0.9,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2688001392906558
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.3,
+    "dev_ndcg@10": 0.270122614132521
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.5,
+    "dev_ndcg@10": 0.27108442503588803
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2697359849840209
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.2,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2678851259700942
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2685194962627873
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.5,
+    "dev_ndcg@10": 0.27117113807575033
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.75,
+    "dev_ndcg@10": 0.2690021670033347
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 1.5,
+    "b": 0.9,
+    "dev_ndcg@10": 0.2678347856300415
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.3,
+    "dev_ndcg@10": 0.2702340542513089
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.5,
+    "dev_ndcg@10": 0.2709353957388783
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.75,
+    "dev_ndcg@10": 0.26868279112080784
+   },
+   {
+    "w_title": 3.0,
+    "w_body": 1.0,
+    "k1": 2.0,
+    "b": 0.9,
+    "dev_ndcg@10": 0.26895984042775833
+   }
+  ]
+ },
+ "ltr": {
+  "chosen": {
+   "num_leaves": 15,
+   "min_child_samples": 100
+  },
+  "grid_dev": [
+   {
+    "num_leaves": 7,
+    "min_child_samples": 20,
+    "best_iteration": 299,
+    "dev_ndcg@10": 0.30770153050814286
+   },
+   {
+    "num_leaves": 7,
+    "min_child_samples": 100,
+    "best_iteration": 495,
+    "dev_ndcg@10": 0.3076952828378743
+   },
+   {
+    "num_leaves": 15,
+    "min_child_samples": 20,
+    "best_iteration": 191,
+    "dev_ndcg@10": 0.3073116968211827
+   },
+   {
+    "num_leaves": 15,
+    "min_child_samples": 100,
+    "best_iteration": 400,
+    "dev_ndcg@10": 0.30944509767774614
+   },
+   {
+    "num_leaves": 31,
+    "min_child_samples": 20,
+    "best_iteration": 154,
+    "dev_ndcg@10": 0.3076949313958432
+   },
+   {
+    "num_leaves": 31,
+    "min_child_samples": 100,
+    "best_iteration": 407,
+    "dev_ndcg@10": 0.30916832578065073
+   }
+  ],
+  "features": [
+   "bm25_title",
+   "bm25_body",
+   "bm25_combined",
+   "bm25_rank",
+   "title_coverage",
+   "body_coverage",
+   "idf_coverage_body",
+   "query_in_title",
+   "title_len",
+   "body_len",
+   "tfidf_cos_title",
+   "tfidf_cos_body",
+   "char_cos",
+   "n_query_terms"
+  ],
+  "importance_gain": {
+   "bm25_title": 1869.035704612732,
+   "bm25_body": 5001.77792853117,
+   "bm25_combined": 5715.626484632492,
+   "bm25_rank": 44952.098631858826,
+   "title_coverage": 731.1972675323486,
+   "body_coverage": 675.2438191175461,
+   "idf_coverage_body": 5556.097235441208,
+   "query_in_title": 125.56819546222687,
+   "title_len": 1372.834617137909,
+   "body_len": 3021.875125169754,
+   "tfidf_cos_title": 3429.2715097665787,
+   "tfidf_cos_body": 11123.712289988995,
+   "char_cos": 34166.8405277729,
+   "n_query_terms": 573.1456779241562
+  }
+ },
+ "test": {
+  "bm25_default": {
+   "ndcg@10": 0.3202405846729886,
+   "mrr": 0.519151870590362,
+   "n_queries": 323
+  },
+  "bm25_tuned": {
+   "ndcg@10": 0.3272798406431505,
+   "mrr": 0.527217998163226,
+   "n_queries": 323
+  },
+  "lambdarank": {
+   "ndcg@10": 0.3332530723198602,
+   "mrr": 0.5370285772571715,
+   "n_queries": 323
+  }
+ },
+ "recall@100_test": 0.2457855489311558,
+ "lift_ndcg@10_pct": 1.8251144540315782,
+ "lift_ci95_pct": [
+  -0.9935375972745053,
+  4.458522859949663
+ ],
+ "queries_better_worse_same": [
+  91,
+  66,
+  166
+ ],
+ "latency_ms_100_candidates": {
+  "median": 2.469146013027057,
+  "p95": 2.9106294590746984,
+  "n": 200
+ },
+ "examples": [
+  {
+   "kind": "gain",
+   "query": "How to Reduce Exposure to Alkylphenols Through Your Diet",
+   "ndcg_bm25": 0.39391687284591304,
+   "ndcg_ltr": 0.7181661472281538,
+   "bm25_top5": [
+    [
+     "Alkylphenols--potential modulators of the allergic response.",
+     1
+    ],
+    [
+     "Inadvertent exposure to xenoestrogens.",
+     1
+    ],
+    [
+     "Alkylphenols and alkylphenol ethoxylates contamination of crustaceans and fishes from the Adriatic Sea (Italy).",
+     2
+    ],
+    [
+     "Xeno-estrogenic compounds in precipitation.",
+     2
+    ],
+    [
+     "Organophosphorus pesticide exposure of urban and suburban preschool children with organic and conventional diets.",
+     0
+    ]
+   ],
+   "ltr_top5": [
+    [
+     "Alkylphenols and alkylphenol ethoxylates contamination of crustaceans and fishes from the Adriatic Sea (Italy).",
+     2
+    ],
+    [
+     "Alkylphenols in human milk and their relations to dietary habits in central Taiwan.",
+     2
+    ],
+    [
+     "Alkylphenols in human milk and their relations to dietary habits in central Taiwan.",
+     2
+    ],
+    [
+     "p-Nonyl-phenol: an estrogenic xenobiotic released from \"modified\" polystyrene.",
+     2
+    ],
+    [
+     "Alkylphenols--potential modulators of the allergic response.",
+     1
+    ]
+   ]
+  },
+  {
+   "kind": "loss",
+   "query": "Vitamin C-Enriched Bacon",
+   "ndcg_bm25": 1.0,
+   "ndcg_ltr": 0.3333333333333333,
+   "bm25_top5": [
+    [
+     "Effects of vitamins C and E on N-nitroso compound formation, carcinogenesis, and cancer.",
+     2
+    ],
+    [
+     "Effect of vitamin C supplements on physical performance.",
+     0
+    ],
+    [
+     "Effect of vitamin C supplements on urinary oxalate and pH in calcium stone-forming patients.",
+     0
+    ],
+    [
+     "Vitamins E and C in the Prevention of Cardiovascular Disease in Men: The Physicians\u2019 Health Study II Randomized Trial",
+     0
+    ],
+    [
+     "Vitamins C and E and Beta Carotene Supplementation and Cancer Risk: A Randomized Controlled Trial",
+     0
+    ]
+   ],
+   "ltr_top5": [
+    [
+     "Hazelnut-enriched diet improves cardiovascular risk biomarkers beyond a lipid-lowering effect in hypercholesterolemic subjects.",
+     0
+    ],
+    [
+     "Vitamins E and C in the Prevention of Cardiovascular Disease in Men: The Physicians\u2019 Health Study II Randomized Trial",
+     0
+    ],
+    [
+     "Vitamin B12 sources and bioavailability.",
+     0
+    ],
+    [
+     "Effects of dietary proteins on plasma lipoprotein levels in normal subjects: interaction with dietary cholesterol.",
+     0
+    ],
+    [
+     "Survey of naturally and conventionally cured commercial frankfurters, ham, and bacon for physio-chemical characteristics that affect bacterial growth.",
+     0
+    ]
+   ]
+  }
+ ],
+ "cross_encoder": {
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2 (ONNX, 22M params, zero-shot)",
+  "train_queries_used": 244,
+  "test": {
+   "cross_encoder_zero_shot": {
+    "ndcg@10": 0.33849747540180664,
+    "mrr": 0.5723760178656346,
+    "n_queries": 323
+   },
+   "lambdarank_same_subset": {
+    "ndcg@10": 0.3257640489205111,
+    "mrr": 0.5291905572680303,
+    "n_queries": 323
+   },
+   "lambdarank_plus_ce": {
+    "ndcg@10": 0.33956792053215046,
+    "mrr": 0.5590048365673737,
+    "n_queries": 323
+   }
+  },
+  "lambdarank_same_subset_dev_ndcg@10": 0.29746783175591685,
+  "lambdarank_plus_ce_dev_ndcg@10": 0.31350225722379704,
+  "ce_latency_ms_100_candidates": {
+   "median": 1398.8014170026872,
+   "p95": 1485.9160669875564,
+   "n": 20
+  }
+ },
+ "runtime_sec": 70.0
+}
